@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael Jackson | Buse'nin Dünyası</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fffafb;
+  color: #51434a;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+nav {
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  
+  border-bottom: 1px solid #f1e5e9;
+}
+
+nav a {
+  color: #986d7e;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 20px 35px;
+}
+
+.subtitle {
+  color: #b58b9b;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 7vw, 55px);
+  color: #725461;
+  margin: 10px 0;
+}
+
+.hero p {
+  color: #a47f8e;
+}
+
+.main-photo {
+  width: 100%;
+  max-width: 850px;
+  height: 420px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 5px;
+  margin-top: 30px;
+}
+
+section {
+  max-width: 950px;
+  margin: auto;
+  padding: 55px 25px;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  color: #795b69;
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.story {
+  background: #fbedf2;
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+  color: #705966;
+  font-size: 16px;
+}
+
+.story p {
+  margin-top: 12px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 9px;
+  transition: transform .3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.025);
+}
+
+.songs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.song {
+  background: #fbedf2;
+  padding: 17px;
+  border-radius: 9px;
+  color: #765969;
+  text-align: center;
+}
+
+.song span {
+  color: #b68b9c;
+  margin-right: 8px;
+}
+
+.albums {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.album {
+  background: #f7e9ee;
+  color: #765969;
+  padding: 13px 22px;
+  border-radius: 30px;
+}
+
+.quote {
+  text-align: center;
+  padding: 40px 20px;
+  color: #9d7787;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+}
+
+footer {
+  background: #fbedf2;
+  text-align: center;
+  padding: 25px;
+  color: #906d7d;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery img {
+    height: 210px;
+  }
+
+  .main-photo {
+    height: 320px;
+  }
+
+  .story {
+    padding: 23px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a class="logo" href="index.html">Buse ♡</a>
+  <a href="index.html">Ana Sayfaya Dön</a>
+</nav>
+
+<header class="hero">
+  <div class="subtitle">MY FAVORITE ARTIST</div>
+  <h1>Michael Jackson</h1>
+  <p>En Sevdiğim Sanatçı ♡</p>
+
+  <img class="main-photo"
+  src="varliklar/resimler/IMG_0272.jpeg"
+  alt="Michael Jackson Bad dönemi">
+</header>
+
+<section>
+  <h2 class="section-title">Benim Michael Jackson Hikâyem</h2>
+
+  <div class="story">
+    <p>
+    Michael Jackson'u biraz geç tanıdım.
+    Keşke onu çok daha önce tanımış olsaydım.
+    Onu keşfettikçe ne kadar büyük bir sanatçı
+    olduğunu ve ne kadar iyi bir insan olduğunu
+    fark ettim.
+    </p>
+
+    <p>
+    Sadece müziğiyle değil, yeteneği,
+    sanatı, duyarlılığı ve dünyaya bıraktığı
+    izlerle de beni etkiledi.
+    Onun müziğini keşfetmek benim için
+    çok özel bir yolculuk oldu.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Michael Jackson ♡</h2>
+
+  <div class="gallery">
+    <img src="varliklar/resimler/IMG_0272.jpeg"
+    alt="Michael Jackson Bad dönemi">
+
+    <img src="varliklar/resimler/IMG_0271.jpeg"
+    alt="Michael Jackson portresi">
+
+    <img src="varliklar/resimler/IMG_0270.jpeg"
+    alt="Michael Jackson sahnede">
+
+    <img src="varliklar/resimler/IMG_0269.jpeg"
+    alt="Michael Jackson portresi">
+
+    <img src="varliklar/resimler/IMG_0268.jpeg"
+    alt="Michael Jackson siyah beyaz fotoğraf">
+
+    <img src="varliklar/resimler/IMG_0267.jpeg"
+    alt="Michael Jackson kral kostümüyle">
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">En Sevdiğim Şarkılar</h2>
+
+  <div class="songs">
+    <div class="song"><span>01</span> Who Is It</div>
+    <div class="song"><span>02</span> Chicago</div>
+    <div class="song"><span>03</span> You Rock My World</div>
+    <div class="song"><span>04</span> Dirty Diana</div>
+    <div class="song"><span>05</span> Come Together</div>
+    <div class="song"><span>06</span> Smooth Criminal</div>
+    <div class="song"><span>07</span> Tabloid Junkie</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Sevdiğim Albümler</h2>
+
+  <div class="albums">
+    <div class="album">Off the Wall</div>
+    <div class="album">Thriller</div>
+    <div class="album">Bad</div>
+    <div class="album">Dangerous</div>
+    <div class="album">HIStory</div>
+  </div>
+</section>
+
+<div class="quote">
+  "Music is my way of expressing myself."
+</div>
+
+<footer>
+  Buse tarafından sevgiyle hazırlandı ♡
+  <br>
+  Michael Jackson'a küçük bir hayran köşesi.
+</footer>
+
+</body>
+</html>

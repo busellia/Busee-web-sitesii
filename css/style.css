@@ -490,3 +490,91 @@ footer {
   border-color: rgba(155, 111, 214, .34);
   box-shadow: 0 16px 34px rgba(155, 111, 214, .14);
 }
+
+
+/* ---------- Yeni bütüncül tema: soft lavender diary ---------- */
+:root {
+  --bg: #faf7fc;
+  --surface: #fffdfd;
+  --text: #352b40;
+  --muted: #81758d;
+  --accent: #9877c5;
+  --accent-2: #d9a3c3;
+  --soft: #f1eaf7;
+  --line: rgba(142, 111, 180, .18);
+  --shadow: 0 12px 32px rgba(91, 65, 120, .09);
+  color-scheme: light;
+}
+body {
+  background:
+    radial-gradient(ellipse at 8% 4%, rgba(224, 203, 241, .28), transparent 32%),
+    radial-gradient(ellipse at 92% 28%, rgba(245, 220, 235, .30), transparent 30%),
+    var(--bg);
+}
+nav {
+  background: rgba(250, 247, 252, .90);
+  backdrop-filter: blur(14px);
+  border-bottom-color: rgba(142, 111, 180, .16);
+}
+.links a { transition: color .2s, background .2s; }
+.links a:hover { color: var(--accent); }
+.hero h1, .section-title h2, .about h2 {
+  color: #49375b;
+}
+.hero .btn, .btn {
+  background: linear-gradient(110deg, #9877c5, #c58eb8);
+  border: 0;
+  box-shadow: 0 8px 22px rgba(152, 119, 197, .22);
+}
+.hero .btn:hover, .btn:hover {
+  box-shadow: 0 12px 28px rgba(152, 119, 197, .30);
+}
+.card, .now-card, .music-panel, .about {
+  border: 1px solid rgba(142, 111, 180, .16);
+  box-shadow: var(--shadow);
+}
+.card, .now-card {
+  background: rgba(255, 253, 253, .92);
+  border-radius: 24px;
+}
+.card:hover, .now-card:hover {
+  border-color: rgba(152, 119, 197, .32);
+  box-shadow: 0 18px 38px rgba(91, 65, 120, .13);
+}
+.icon {
+  background: linear-gradient(145deg, #eee5f8, #faeaf2);
+  color: #8665ae;
+}
+.about {
+  background: linear-gradient(135deg, #f0e9f7, #faedf4);
+}
+.about-img {
+  background: linear-gradient(145deg, #b69ad8, #dfaac8);
+}
+.section-title span, .now-label, .music-heading .eyebrow {
+  color: #9877c5;
+}
+.music-panel {
+  background: linear-gradient(135deg, #eee7f8, #f8edf5);
+  border-color: rgba(152, 119, 197, .22);
+}
+.music-note {
+  background: #e4d8f1;
+  color: #8060a9;
+}
+.song-chips span {
+  background: rgba(255, 255, 255, .82);
+  border-color: rgba(152, 119, 197, .20);
+}
+.now-card .now-photo {
+  background: #f5eef8;
+}
+.socials a {
+  border: 1px solid var(--line);
+  background: rgba(255, 253, 253, .88);
+}
+footer { border-top-color: var(--line); }
+@media (max-width: 700px) {
+  nav { background: rgba(250, 247, 252, .96); }
+  .links a { margin-left: 9px; }
+}

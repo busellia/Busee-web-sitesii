@@ -861,3 +861,60 @@ nav {
       repeating-linear-gradient(to bottom, #fff0f6 0px, #fff0f6 43px, #edc5d8 44px, #fff0f6 45px);
   }
 }
+
+
+/* En Sevdiğim Şeyler: canlı pembe ve daha okunaklı yazılar */
+.favorite-notebook {
+  background:
+    linear-gradient(90deg, transparent 0 55px, rgba(201, 67, 128, .72) 55px 58px, transparent 58px),
+    repeating-linear-gradient(to bottom, #ffe0ed 0px, #ffe0ed 43px, #e9a8c5 44px, #ffe0ed 45px);
+  border: 2px solid #df8eb2;
+  box-shadow: 0 20px 46px rgba(190, 72, 128, .24), inset 8px 0 0 rgba(225, 133, 174, .42);
+}
+.favorite-notebook-heading > span {
+  color: #b83270;
+  font-size: 14px;
+}
+.favorite-notebook-heading h2 {
+  color: #8f285d;
+  font-size: clamp(32px, 4.5vw, 42px);
+}
+.favorite-notebook-heading p {
+  color: #85445f;
+  font-size: 15px;
+}
+.notebook-spiral i { border-color: #c9578c; border-width: 3px; }
+.notebook-entry {
+  min-height: 88px;
+  border-bottom: 1.5px dashed rgba(173, 64, 113, .58);
+}
+.notebook-entry-icon {
+  width: 42px;
+  height: 42px;
+  font-size: 23px;
+  background: #fff8fb;
+}
+.notebook-entry h3 {
+  color: #81284f;
+  font-size: 20px;
+}
+.notebook-entry p {
+  color: #75475b;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.entry-heart, .notebook-bottom-doodle {
+  color: #b83270;
+  font-size: 20px;
+}
+@media (max-width: 600px) {
+  .favorite-notebook {
+    background:
+      linear-gradient(90deg, transparent 0 32px, rgba(201, 67, 128, .72) 32px 35px, transparent 35px),
+      repeating-linear-gradient(to bottom, #ffe0ed 0px, #ffe0ed 47px, #e9a8c5 48px, #ffe0ed 49px);
+  }
+  .notebook-entry { min-height: 90px; }
+  .notebook-entry h3 { font-size: 18px; }
+  .notebook-entry p { font-size: 13px; }
+  .favorite-notebook-heading p { font-size: 14px; }
+}

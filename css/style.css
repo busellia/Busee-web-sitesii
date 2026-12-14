@@ -835,3 +835,29 @@ nav {
   .notebook-entry h3 { font-size: 15px; }
   .notebook-entry p { font-size: 11px; }
 }
+
+
+/* En Sevdiğim Şeyler defteri: daha canlı, belirgin pembe */
+.favorite-notebook {
+  background:
+    linear-gradient(90deg, transparent 0 55px, rgba(210, 92, 143, .48) 55px 58px, transparent 58px),
+    repeating-linear-gradient(to bottom, #fff0f6 0px, #fff0f6 39px, #edc5d8 40px, #fff0f6 41px);
+  border: 1px solid #e9a9c5;
+  box-shadow: 0 20px 46px rgba(190, 92, 137, .20), inset 8px 0 0 rgba(232, 164, 194, .38);
+}
+.favorite-notebook-heading > span { color: #c45f8e; }
+.favorite-notebook-heading h2 { color: #9d456e; }
+.favorite-notebook-heading p { color: #a66b86; }
+.notebook-spiral i { border-color: #cf7fa2; }
+.notebook-entry { border-bottom-color: rgba(197, 111, 151, .48); }
+.notebook-entry-icon { background: rgba(255, 255, 255, .88); }
+.notebook-entry h3 { color: #98516f; }
+.notebook-entry p { color: #956f82; }
+.entry-heart, .notebook-bottom-doodle { color: #c76d98; }
+@media (max-width: 600px) {
+  .favorite-notebook {
+    background:
+      linear-gradient(90deg, transparent 0 32px, rgba(210, 92, 143, .48) 32px 35px, transparent 35px),
+      repeating-linear-gradient(to bottom, #fff0f6 0px, #fff0f6 43px, #edc5d8 44px, #fff0f6 45px);
+  }
+}

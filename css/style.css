@@ -447,3 +447,20 @@ footer {
     max-height: 170px;
   }
 }
+
+
+/* En Çok Dinlediğim Şarkılar - yumuşak lavanta tonu */
+.music-panel {
+  background: linear-gradient(135deg, #eee6fa 0%, #f5edf8 55%, #f9edf4 100%);
+  border: 1px solid rgba(155, 111, 214, 0.28);
+  box-shadow: 0 10px 28px rgba(125, 89, 170, 0.10);
+}
+.music-note {
+  background: #e5d8f5;
+  color: #875bbd;
+}
+.music-heading .eyebrow { color: #875bbd; }
+.song-chips span {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(155, 111, 214, 0.22);
+}

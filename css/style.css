@@ -673,3 +673,30 @@ nav {
   .notebook-cover { padding: 42px 20px 28px 34px; margin-bottom: 32px; }
   .notebook-cover::before { letter-spacing: 7px; }
 }
+
+
+/* Spotify bağlantılı şarkı etiketleri */
+.song-chips a {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .84);
+  border: 1px solid rgba(201, 130, 166, .22);
+  color: var(--text);
+  font-size: 13px;
+  text-decoration: none;
+  transition: transform .2s, background .2s, border-color .2s;
+}
+.song-chips a:hover {
+  transform: translateY(-2px);
+  background: #fff;
+  border-color: rgba(201, 130, 166, .48);
+}
+.song-chips .spotify-mark {
+  color: #a86d91;
+  font-size: 11px;
+  font-weight: 600;
+}
